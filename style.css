@@ -1,0 +1,83 @@
+.divv {
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+    background-color: aqua;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    align-items: center;
+}
+
+.add {
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+    border: none;
+    width: 150px;
+}
+
+.add:hover {
+    border: 4px solid  blueviolet;
+    height: 55px;
+    width: 155px;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+td {
+    border-bottom: 1px solid gray;
+}
+
+.addForm {
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.res {
+    height: 30px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.res:hover {
+    height: 35px;
+    border: 2px solid blue;
+}
+
+.close {
+    height: 35px;
+}
+
+.rew {
+    height: 33px;
+    margin-bottom: 20px;
+}
+
+.srch {
+    height: 33px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.srch:hover{
+    height: 40px;
+    border: 2px solid blueviolet;
+}
+
+.dialog1{
+    border-radius: 10px;
+}

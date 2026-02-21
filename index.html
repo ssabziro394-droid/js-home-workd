@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="divv">
+        <h1>User Management</h1>
+        <div>
+            <button class="add">+ Add New User </button>
+            <input class="srch" type="text" placeholder="ℹ️">
+        </div>
+    </div>
+
+
+    <dialog class="dialog">
+        <form class="addForm">
+            <input class="res" name="avatar" type="text" placeholder="Avatar">
+            <input class="res" name="name" type="text" placeholder="User Name">
+            <input class="res" name="data" type="text" placeholder="Data Birthdey">
+            <input class="res" name="Role" type="text" placeholder="Role">
+            <button class="rew" type="submit">+Add New User</button>
+            <button class="close" type="button">close</button>
+        </form>
+    </dialog>
+
+
+    <table>
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>Avatar</th>
+                <th>Name</th>
+                <th>Data Created</th>
+                <th>Role</th>
+                <th> Actions</th>
+            </tr>
+        </thead>
+        <tbody class="box"></tbody>
+    </table>
+
+
+    <dialog class="dialog1">
+    </dialog>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
